@@ -1,0 +1,14 @@
+.tabs{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+}
+.tab-item{
+    margin: 36px;
+    color: green;
+    
+}
+.tab-item.active{
+    color: red;
+}
